@@ -1,3 +1,5 @@
+note : you need https://github.com/Grizz1e/general-election-2082-candidates to fetch the data
+
 # Nepal Election 2082 - Web Application
 
 A comprehensive web application for Nepal's General Election 2082 (House of Representatives) featuring:
